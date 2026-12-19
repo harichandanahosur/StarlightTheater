@@ -18,7 +18,7 @@ def open_seats(chart):
         j = 0
         for col in chart:
             j+=1
-            newChart = newChart.append((i,j))
+            newChart.append((i,j))
     return newChart
     
 
