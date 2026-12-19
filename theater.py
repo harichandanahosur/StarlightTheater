@@ -12,13 +12,13 @@ from data import CHART, EVENTS, SHOWS
 # Every open seat, as a list of (row, seat).
 def open_seats(chart):
     i = 0
-    newChart = ()
+    newChart = []
     for row in chart:
         i+=1
         j = 0
         for col in chart:
             j+=1
-            newChart = (i,j)
+            newChart = newChart.append((i,j))
     return newChart
     
 
