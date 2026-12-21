@@ -28,7 +28,6 @@ def open_seats(chart):
 # Each way is a list of (row, seat).
 def all_spots(chart, size):
     seatedList = []
-    count = 1
     for row in len(open_seats(chart)):
         for col in len(open_seats(chart[row])):
         if count <= size:
