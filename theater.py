@@ -11,16 +11,13 @@ from data import CHART, EVENTS, SHOWS
 # -------- Level 1 --------
 # Every open seat, as a list of (row, seat).
 def open_seats(chart):
-    i = 0
-    newChart = []
-    for row in chart:
-        i+=1
-        j = 0
-        for col in row:
-            j+=1
-            if chart[i][j] is "O":
-                newChart.append((i,j))
-    return newChart
+    newList = []
+    for row in range(len(chart)):
+        for col in range (len(chart[row])):
+            if chart[row][col] == "O":
+                newList.append((row + 1,col + 1))
+    return newList 
+                
     
 
 
@@ -29,8 +26,8 @@ def open_seats(chart):
 # Each way is a list of (row, seat).
 def all_spots(chart, size):
     seatedList = []
-    for row in len(open_seats(chart)):
-        for col in len(open_seats(chart[row])):
+    for row in range(len(open_seats(chart))):
+        for col in range (len(open_seats(chart[row]))):
         if count <= size:
             seatedList.append((row,chart))
         
