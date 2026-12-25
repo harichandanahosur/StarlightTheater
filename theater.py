@@ -32,6 +32,7 @@ def all_spots(chart, size):
         for col in range(len(seatedList)):
            if seatedList[chart][row] == "O"
             count += 1
+            
         
 
 
