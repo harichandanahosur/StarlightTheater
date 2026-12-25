@@ -25,11 +25,11 @@ def open_seats(chart):
 # Every way to seat `size` people side by side in one row.
 # Each way is a list of (row, seat).
 def all_spots(chart, size):
-    seatedList = []
+    seatedList = open_seats(chart)
     count = 0
-    for row in range(len(chart))):
-        for col in range(len(open_seats(chart[row]))):
-            if chart
+    for row in range(len(seatedList)):
+        for col in range(len(seatedList)):
+            if seatedList[col][row]  
 
 
 
