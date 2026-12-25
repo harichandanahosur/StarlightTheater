@@ -13,7 +13,7 @@ from data import CHART, EVENTS, SHOWS
 def open_seats(chart):
     newList = []
     for row in range(len(chart)):
-        for col in range (len(chart[row])):
+        for col in range(len(chart[row])):
             if chart[row][col] == "O":
                 newList.append((row + 1,col + 1))
     return newList 
