@@ -26,11 +26,11 @@ def open_seats(chart):
 # Each way is a list of (row, seat).
 def all_spots(chart, size):
     seatedList = []
-    for row in range(len(open_seats(chart))):
-        for col in range (len(open_seats(chart[row]))):
-        if count <= size:
-            seatedList.append((row,chart))
-        
+    count = 0
+    for row in range(len(chart))):
+        for col in range(len(open_seats(chart[row]))):
+            if chart
+
 
 
 # -------- Level 3 --------
